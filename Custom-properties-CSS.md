@@ -2,6 +2,7 @@
 
 
 Voor de analyse fase heb ik in mijn oude code gekeken en gezien wat ik kan verbeteren. In het college heb ik geleerd hoe je custom properties aanmaakt en hoe je deze efficient in je code kan gebruiken. Hieronder heb ik een screenshot van de oude code toegevoegd: 
+
 <img width="484" alt="Scherm­afbeelding 2023-11-22 om 12 53 35" src="https://github.com/DamianR2004/look-and-feel-custom-properties/assets/144007686/7e6b9c9f-4f6c-42b1-8299-c9c0024bc11c">
 
 
